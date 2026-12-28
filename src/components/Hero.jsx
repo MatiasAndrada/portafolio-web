@@ -129,7 +129,7 @@ const Hero = () => {
             <div>
               {/* Mismo titular que el CV. */}
               <motion.h3 custom={0} variants={roleLine} className="role mr-6 ">
-                Técnico superior en Programación · Full Stack Developer
+                Desarrollador Full Stack · Tecnicatura Universitaria en Programación
               </motion.h3>
               <motion.h3 custom={1} variants={roleLine} className="role mr-6 ">
                 React · Next.js · Node.js · TypeScript

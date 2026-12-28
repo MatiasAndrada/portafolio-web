@@ -52,9 +52,10 @@ const About = () => {
             variants={fadeIn('up', 'tween', 0, 0.8, 24)}
             className="px-6 subpixel-antialiased"
           >
-            Soy Desarrollador Full Stack con 3 años de experiencia llevando
+            Soy Desarrollador Full Stack con 2 años de experiencia llevando
             productos a producción con React, Next.js, Node.js y PostgreSQL.
-            Soy Técnico Superior en Programación (UTN) y me enfoco en el
+            Completé la Tecnicatura Universitaria en Programación (UTN, título
+            en trámite) y me enfoco en el
             ownership end-to-end: del modelo de datos al deploy, convirtiendo
             ideas complejas en arquitecturas simples que funcionan.
           </motion.p>

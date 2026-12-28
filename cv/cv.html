@@ -55,28 +55,22 @@
          y build-cv.mjs falla en vez de recortar en silencio. */
     .page {
       width: 210mm;
-      position: relative;
     }
+
+    /* No usar position/z-index/transform/opacity en elementos con texto:
+         Chrome los pinta al final y el texto del PDF queda desordenado
+         para los ATS. Verificar con: pdftotext -raw <pdf> - */
 
     /* ---------- Header ---------- */
     header {
-      position: relative;
       display: flex;
       align-items: center;
       gap: 6mm;
-      padding: 9mm 13mm 9mm;
-      background: var(--navy);
+      padding: 7mm 13mm 8mm;
+      background:
+        linear-gradient(90deg, #0052cc, #00d4ff) bottom / 100% 1.1mm no-repeat,
+        var(--navy);
       color: #ffffff;
-    }
-
-    header::after {
-      content: '';
-      position: absolute;
-      left: 0;
-      right: 0;
-      bottom: 0;
-      height: 1.1mm;
-      background: linear-gradient(90deg, #0052cc, #00d4ff);
     }
 
     .photo {
@@ -133,11 +127,11 @@
     }
 
     section {
-      margin-top: 5.2mm;
+      margin-top: 4mm;
     }
 
     h2 {
-      margin-bottom: 2.4mm;
+      margin-bottom: 1.8mm;
       padding-bottom: 0.9mm;
       border-bottom: 0.35mm solid var(--line);
       font-size: 9.6pt;
@@ -149,13 +143,11 @@
 
     .summary {
       color: var(--ink);
-      text-align: justify;
-      hyphens: auto;
     }
 
     /* ---------- Experience ---------- */
     .job+.job {
-      margin-top: 4.6mm;
+      margin-top: 3.4mm;
     }
 
     .job-head {
@@ -201,23 +193,12 @@
     }
 
     .job li {
-      position: relative;
       padding-left: 4mm;
+      background: linear-gradient(var(--accent), var(--accent)) 0.6mm 0.62em / 1.3mm 1.3mm no-repeat;
     }
 
     .job li+li {
       margin-top: 1mm;
-    }
-
-    .job li::before {
-      content: '';
-      position: absolute;
-      left: 0.6mm;
-      top: 0.62em;
-      width: 1.3mm;
-      height: 1.3mm;
-      border-radius: 0.3mm;
-      background: var(--accent);
     }
 
     .stack {
@@ -234,7 +215,7 @@
     .skills {
       display: grid;
       grid-template-columns: 32mm 1fr;
-      row-gap: 1.4mm;
+      row-gap: 0.9mm;
     }
 
     .skills dt {
@@ -291,7 +272,7 @@
       <div>
         <h1>Matías Andrada</h1>
         <p class="headline">
-          Técnico Superior en Programación · Desarrollador Full Stack
+          Desarrollador Full Stack · Tecnicatura Universitaria en Programación
         </p>
         <p class="headline">
           React · Next.js · Node.js · TypeScript
@@ -301,11 +282,14 @@
             <a href="mailto:matiasandrada5622@gmail.com">matiasandrada5622@gmail.com</a>
           </li>
           <li>
-            <a href="https://matiasandrada.online">matiasandrada.online</a>
+            <a href="tel:+5493532401540">+54 9 353 240-1540</a>
           </li>
           <li>Villa María, Córdoba, Argentina · Remoto</li>
         </ul>
         <ul class="contact">
+          <li>
+            <a href="https://matiasandrada.online">matiasandrada.online</a>
+          </li>
           <li>
             <a href="https://www.linkedin.com/in/matias-andrada-810900217/">linkedin.com/in/matias-andrada-810900217</a>
           </li>
@@ -320,12 +304,12 @@
       <section>
         <h2>Perfil</h2>
         <p class="summary">
-          Desarrollador Full Stack con 3 años de experiencia llevando productos
-          a producción. Construí
-          <b>Nubotik</b>, un SaaS multi-tenant con bot de IA para whatsapp que usan
+          Desarrollador Full Stack con 2 años de experiencia llevando productos
+          a producción con React, Next.js, Node.js y PostgreSQL. Construí
+          <b>Nubotik</b>, un SaaS multi-tenant con bot de IA para WhatsApp que usan
           <b>más de 20 comercios</b>, y en <b>Hacela Simple</b> integré pagos,
-          chat en tiempo real e infraestructura AWS. Técnico Superior en
-          Programación (UTN), con foco en ownership end-to-end: del modelo de
+          chat en tiempo real e infraestructura AWS. Tecnicatura
+          Universitaria en Programación (UTN) completa, título en trámite. Foco en ownership end-to-end: del modelo de
           datos al deploy.
         </p>
       </section>
@@ -336,7 +320,7 @@
         <article class="job">
           <div class="job-head">
             <h3>Nubotik <a href="https://nubotik.com">nubotik.com</a></h3>
-            <span class="date">2025 – Actualidad</span>
+            <span class="date">01/2025 – Actualidad</span>
           </div>
           <p class="role">Desarrollador Full Stack · Único desarrollador</p>
           <p class="context">
@@ -363,14 +347,14 @@
           </ul>
           <p class="stack">
             <b>Stack:</b> Next.js · React · TypeScript · Prisma · PostgreSQL ·
-            Supabase · WhatsApp Business API · Resend · Vercel
+            Supabase · TailwindCSS · WhatsApp Business API · Resend · Vercel
           </p>
         </article>
 
         <article class="job">
           <div class="job-head">
             <h3>Hacela Simple</h3>
-            <span class="date">2024 – 2026</span>
+            <span class="date">02/2025 – 02/2026</span>
           </div>
           <p class="role">Desarrollador Full Stack</p>
           <p class="context">
@@ -394,10 +378,10 @@
               Desarrollé la <b>PWA</b> (Workbox) y un blog autoadministrable
               (Astro + Strapi) que el equipo gestiona sin desarrolladores.
             </li>
-            <!-- <li>
+            <li>
               Administré la <b>infraestructura de producción</b>: Linux, Nginx
               (proxy inverso, SSL) y AWS (EC2, S3, Route 53).
-            </li> -->
+            </li>
           </ul>
         </article>
       </section>
@@ -405,15 +389,17 @@
       <section>
         <h2>Habilidades técnicas</h2>
         <dl class="skills">
+          <dt>Lenguajes</dt>
+          <dd>TypeScript · JavaScript (ES6+) · SQL</dd>
           <dt>Frontend y móvil</dt>
           <dd>
-            React · Next.js · Astro · React Native · Zustand · Redux · TanStack Query · React Hook Form ·
+            React · Next.js · Astro · React Native · TailwindCSS · Zustand · Redux · TanStack Query · React Hook Form ·
             Zod · i18n · PWA
           </dd>
           <dt>Backend y datos</dt>
           <dd>
             Node.js · Express · REST · GraphQL · WebSockets · PostgreSQL · Prisma ·
-            Drizzle · Supabase
+            Drizzle · Supabase · Strapi
           </dd>
           <dt>Auth, pagos e IA</dt>
           <dd>
@@ -422,7 +408,7 @@
           </dd>
           <dt>Cloud y DevOps</dt>
           <dd>
-            AWS · Docker · Linux · Nginx · Vercel · CI/CD
+            AWS (EC2, S3, Route 53) · Docker · Linux · Nginx · Vercel · CI/CD · Git
           </dd>
         </dl>
       </section>
@@ -431,20 +417,18 @@
         <section>
           <h2>Formación</h2>
           <div class="item">
-            <p class="item-title">Técnico Superior en Programación</p>
-            <p class="item-meta">UTN · Facultad Regional Villa María · 2023 – 2026</p>
+            <p class="item-title">Tecnicatura Universitaria en Programación</p>
+            <p class="item-meta">UTN · Facultad Regional Villa María · 2023 – 09/2026</p>
+            <p class="item-note">Plan de estudios completo · Título en trámite</p>
           </div>
           <div class="item">
             <p class="item-title">Carrera Desarrollador Full Stack</p>
             <p class="item-meta">Coderhouse · 2021 – 2023</p>
             <p class="item-note">
-              · Desarrollo web
-              · Javascript
-              · React
-              · Desarrollo backend
+              Desarrollo Web (2021) · JavaScript (2022) · React · Backend (2023)
             </p>
           </div>
-          <h2 style="margin-top: 3.6mm">Idiomas</h2>
+          <h2 style="margin-top: 3mm">Idiomas</h2>
           <p>
             <b>Español</b> nativo · <b>Inglés</b> intermedio (en formación)
           </p>
@@ -460,15 +444,15 @@
           </div>
           <div class="item">
             <p class="item-title">Next.js</p>
-            <p class="item-meta">Coderhouse</p>
+            <p class="item-meta">Coderhouse · 02/2024</p>
           </div>
           <div class="item">
             <p class="item-title">Desarrollo de Aplicaciones · React Native</p>
-            <p class="item-meta">Coderhouse</p>
+            <p class="item-meta">Coderhouse · 03/2024</p>
           </div>
           <div class="item">
             <p class="item-note">
-              Títulos y Credenciales de verificables en
+              Certificados disponibles en
               <a href="https://matiasandrada.online"><b>matiasandrada.online</b></a>
             </p>
           </div>

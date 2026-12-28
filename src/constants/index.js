@@ -94,9 +94,10 @@ export const navLinks = [
 // "Certificaciones" del CV (cv/cv.html).
 const education = [
   {
-    title: 'Técnico Superior en Programación',
+    title: 'Tecnicatura Universitaria en Programación',
     institution: 'UTN — Facultad Regional Villa María',
-    date: '2023 – 2026'
+    date: '2023 – 09/2026',
+    note: 'Plan de estudios completo · Título en trámite'
   },
   {
     title: 'Carrera Desarrollador Full Stack',
@@ -122,21 +123,21 @@ const certificates = [
     issuer: 'Coderhouse',
     year: 2024,
     image: nextCertificate,
-    link: 'https://pub.coderhouse.com/legacy-certificates/65e9017682e54de735329c41?lang=es'
+    link: '/certificates/coderhouse-nextjs.pdf'
   },
   {
     title: 'React Native',
     issuer: 'Coderhouse',
     year: 2024,
     image: desarrolloAppCertificate,
-    link: 'https://pub.coderhouse.com/legacy-certificates/661b1a67a9be799635fb3bc4?lang=es'
+    link: '/certificates/coderhouse-desarrollo-aplicaciones.pdf'
   },
   {
     title: 'Programación Backend',
     issuer: 'Coderhouse',
     year: 2023,
     image: backendCertificate,
-    link: 'https://pub.coderhouse.com/legacy-certificates/63f5609005d81e000e838b34?lang=es'
+    link: '/certificates/coderhouse-backend.pdf'
   },
   {
     title: 'React.js',
@@ -150,14 +151,14 @@ const certificates = [
     issuer: 'Coderhouse',
     year: 2022,
     image: javascriptCertificate,
-    link: 'https://pub.coderhouse.com/legacy-certificates/624c3073fa5d58001aa9d6a4?lang=es'
+    link: '/certificates/coderhouse-javascript.pdf'
   },
   {
     title: 'Desarrollo Web',
     issuer: 'Coderhouse',
     year: 2021,
     image: webDesignCertificate,
-    link: 'https://pub.coderhouse.com/legacy-certificates/61cdec542bed53003d8455e1?lang=es'
+    link: '/certificates/coderhouse-desarrollo-web.pdf'
   }
 ]
 
@@ -404,7 +405,7 @@ const experiences = [
       'SaaS multi-tenant de reservas y listas de espera, creado desde cero como MVP por encargo. Hoy lo usan más de 20 comercios en Argentina.',
     icon: nubotikIcon,
     iconBg: '#1a9e78',
-    date: '2025 – Actualidad',
+    date: '01/2025 – Actualidad',
     points: [
       'Diseñé la arquitectura multi-tenant, con un panel para cada comercio y un panel central para administrar cuentas, funcionalidades, clientes y campañas de marketing.',
       'Integré un bot de IA (LLMs + WhatsApp Business API) que toma reservas de forma automática y reduce la gestión manual del comercio.',
@@ -431,7 +432,7 @@ const experiences = [
       'Marketplace de movilidad y turismo (PWA): vehículos —autos, motos y embarcaciones—, viajes y excursiones, con oferentes y compradores en la misma plataforma.',
     icon: hacelasimpleIcon,
     iconBg: '#E6DEDD',
-    date: '2024 – 2026',
+    date: '02/2025 – 02/2026',
     points: [
       'Implementé los pagos con Mercado Pago y Fiserv y un sistema de comisiones configurable desde el panel de administración, sin tocar código.',
       'Diseñé e implementé la expansión del marketplace a viajes y excursiones: flujos de publicación, validación y administración.',

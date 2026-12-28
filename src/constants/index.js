@@ -583,7 +583,7 @@ const projects = [
   {
     name: 'SpaceXMirror',
     description:
-      'Explorador de datos de SpaceX construido con Astro: listados paginados desde la API, filtros y galería de imágenes. Desplegado en Cloudflare Pages.',
+      'Explorador estático de datos de SpaceX construido con Astro: lanzamientos, cohetes, cores y cápsulas, con fichas de detalle y galería de imágenes. Desplegado en Cloudflare Pages.',
     tags: [
       {
         name: 'Astro',

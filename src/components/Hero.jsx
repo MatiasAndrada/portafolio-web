@@ -152,7 +152,7 @@ const Hero = () => {
               <motion.a
                 custom={1}
                 variants={socialIcon}
-                href="https://www.linkedin.com/in/matias-andrada-810900217/"
+                href="https://www.linkedin.com/in/mat%C3%ADas-andrada-810900217/"
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="LinkedIn"
